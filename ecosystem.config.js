@@ -3,9 +3,9 @@ module.exports = {
         {
             name: 'shakhbozpulatov',
             script: 'dist/main.js',
-            cwd: '/var/www/your-nest-app',
-            instances: 1,              // CPU yadrosi ko'p bo'lsa 'max' qiling
-            exec_mode: 'fork',         // cluster mode uchun 'cluster'
+            cwd: '/var/www/ai-chat-backend/speaking-app-back',
+            instances: 1,
+            exec_mode: 'fork',
             autorestart: true,
             watch: false,
             max_memory_restart: '500M',
